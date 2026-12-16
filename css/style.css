@@ -1,0 +1,193 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+/* || CSS Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* || VARIABLES */
+:root {
+    --CONTENT-WIDTH: 768px;
+}
+
+
+/* UTILITY */
+span {
+    white-space: nowrap;
+}
+
+
+
+/* || GENERAL */
+
+body {
+    font-family: "Roboto Condensed", sans-serif;
+    background-color: #eee;
+}
+
+/* || FLOW-CONTENT */
+
+main {
+    max-width: var(--CONTENT-WIDTH);
+    margin-inline: auto;
+    padding-bottom: 2rem;
+
+    display: flex;
+    flex-direction: column;
+    row-gap: 1.5rem;
+
+    box-shadow: 0rem 0.75rem 10px rgb(215, 215, 215);
+}
+
+.hero h1 {
+    font-weight: 500;
+    font-size: 2rem;
+    text-transform: uppercase;
+}
+
+.hero figure {
+    height: 100vh;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.hero figcaption {
+    height: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero__bg {
+    height: 50%;
+    background-image: url("../img/camera1024x576.webp");
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+
+.hero a {
+    text-decoration: none;
+    color: black;
+    opacity: 0.6;
+    font-size: 1.25rem;
+
+    display: block;
+    margin: 1rem auto 0px;
+    padding: 0.65rem;
+
+    border: 1px solid #333;
+    border-radius: 30px;
+    width: 150px;
+}
+
+.images__header {
+    padding: 1rem;
+    background-color: #333;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: whitesmoke;
+}
+
+.images__header h2 {
+    border-left: 2px solid whitesmoke;
+    border-right: 2px solid whitesmoke;
+    padding-inline: 1rem;
+
+    font-weight: 400;
+    font-size: 1.2rem;
+    text-transform: capitalize;
+}
+
+
+.images {
+    display: flex;
+    flex-direction: column;
+    row-gap: 1rem;
+}
+
+.images figure {
+    display: grid;
+    grid-template-columns: 1fr;
+    text-align: center;
+    row-gap: 0.8rem;
+}
+
+footer {
+    max-width: var(--CONTENT-WIDTH);
+    margin: 2rem auto;
+    
+    display: grid;
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 1rem;
+}
+
+footer h3 {
+    font-size: 3rem;
+}
+
+footer a {
+    color: black;
+}
+
+footer span {
+    display: block;
+}
+
+
+@media screen and (min-width: 768px) {
+    :root {
+        --CONTENT-WIDTH: 992px;
+    }
+
+    .hero figure {
+        flex-direction: row;
+    }
+
+    .hero figcaption{
+        width: 50%;
+        height: 100%;
+    }
+
+    .hero__bg {
+        width: 50%;
+        height: 100%;
+    }
+
+    .images__header h2 {
+        font-size: 1.5rem;
+    }
+    
+    .images__header {
+        padding: 1.5rem;
+    }
+
+    .images h3 {
+        font-size: 1.5rem;
+    }
+
+    .images figcaption {
+        font-size: 1.25rem;
+    }
+}

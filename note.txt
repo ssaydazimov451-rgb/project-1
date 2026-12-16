@@ -1,0 +1,9 @@
+
+
+
+1) height: 100vh on the hero. On phones, 100vh includes the browser's address bar area,
+so the hero can be cut off. Use min-height: 100svh.
+
+2) . Your alt text repeats the figcaption word for word, so screen readers read it twice.
+
+3) too much images, so use loading="lazy"
